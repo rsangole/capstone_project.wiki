@@ -1,1 +1,1 @@
-Welcome to the capstone_project wiki!
+This can host a process flow chart for how the project was run. @mike: we can store other "PM" type stuff here too.
