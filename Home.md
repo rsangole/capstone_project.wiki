@@ -1,1 +1,1 @@
-Welcome to the capstone_project wiki!
+Welcome to our Predict 498 Capstone wiki!
